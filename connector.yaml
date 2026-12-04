@@ -1,0 +1,6 @@
+id: "custom.eitaa-mcp"
+title: "Eitaa MCP"
+description: "Use Eitaa through the sabereen/eitaa-mcp server (own account via the EitaaBun backend, terminal OTP login) and the Eitaayar API."
+include_in_prompt: true
+require_auth: true
+aliases: ["Eitaa", "ایتا"]
